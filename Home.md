@@ -1,6 +1,6 @@
 # Welcome to the paths wiki!
 
-'''java
+~~~java  
 package searchroute;
 
 import java.io.BufferedReader;
@@ -35,17 +35,17 @@ public class MyGraph {
 	private ArrayList<Integer>[] adjList;
 
 	//hashMapの形式は以下：
-	// 0,KYK0010
+	// 0,KKK0010
 	// 1,suitokuKyakuNameCommand.java
 	private Map<Integer,String> numberToName;	
 
 	//hashMapの形式は以下：
-	// KYK0010,0
-	// suitokuKyakuNameCommand.java,0
+	// KKK0010,0
+	// kkkNameCommand.java,0
 	private Map<String,Integer> nameToNumber;	
 
 	//Listの形式は以下：
-	//KYK0010,suitokuKyakuNameCommand.java
+	//KYK0010,kkkNameCommand.java
 	private ArrayList<String>  routeLink;
 
 	public MyGraph() {
@@ -196,6 +196,4 @@ public class MyGraph {
 	} 
 } 
 
-// This code is contributed by Himanshu Shekhar. 
-
-'''
+~~~
